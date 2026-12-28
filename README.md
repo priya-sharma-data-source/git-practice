@@ -6,5 +6,3 @@ My skills are excel, python, power bi and SQL.
 
 Today i learned daily git workflow.
 
-This update is made in my first feature branch.
-
