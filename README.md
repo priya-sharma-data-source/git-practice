@@ -12,7 +12,7 @@ Markdown
 
 \## About me
 
-I am learning Git and GitHub.
+I am learning Git and GitHub from master branch.
 
 
 
