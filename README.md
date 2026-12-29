@@ -1,6 +1,6 @@
 My First Git Project
 
-I am learning Git and GitHub.
+I am learning Git, GitHub and Data Analytics.
 
 My skills are excel, python, power bi and SQL.
 
@@ -10,7 +10,7 @@ Today i learned daily git workflow.
 
 Markdown
 
-\## About me 
+\## About me
 
 I am learning Git and GitHub.
 
@@ -20,7 +20,7 @@ I am learning Git and GitHub.
 
 * excel
 * python
-* power bi 
+* power bi
 * SQL
 
 
